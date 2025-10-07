@@ -1,0 +1,6 @@
+@AudioConverter_HostAddress = http://localhost:5297
+
+GET {{AudioConverter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
